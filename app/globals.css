@@ -1,0 +1,190 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.home {
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+.header {
+  height: 65px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111111;
+  border-bottom: 1px solid #242424;
+}
+
+.header h1 {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.menu {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 27px;
+}
+
+.hero {
+  min-height: 320px;
+  margin: 15px;
+  padding: 35px 22px;
+  display: flex;
+  align-items: center;
+  border-radius: 12px;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.3)),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1000")
+    center/cover;
+}
+
+.tag {
+  color: #ff3333;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h2 {
+  font-size: 34px;
+  line-height: 1.2;
+  max-width: 300px;
+  margin: 15px 0;
+}
+
+.hero p {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 280px;
+}
+
+.watch {
+  margin-top: 20px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 5px;
+  background: #e50914;
+  color: white;
+  font-weight: bold;
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 15px;
+}
+
+.categories button {
+  flex-shrink: 0;
+  padding: 9px 17px;
+  border: 1px solid #333;
+  border-radius: 20px;
+  background: #181818;
+  color: white;
+}
+
+.categories button:first-child {
+  background: #e50914;
+  border-color: #e50914;
+}
+
+.section {
+  padding: 22px 15px;
+}
+
+.section h2 {
+  font-size: 21px;
+  margin-bottom: 17px;
+}
+
+.drama-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.drama-card {
+  overflow: hidden;
+  background: #171717;
+  border-radius: 8px;
+}
+
+.drama-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.drama-info {
+  padding: 11px;
+}
+
+.drama-info h3 {
+  font-size: 14px;
+}
+
+.drama-info p,
+.muted {
+  color: #999;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 65px;
+  background: #111;
+  border-top: 1px solid #292929;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.bottom-nav a {
+  color: #aaa;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 19px;
+}
+
+.bottom-nav span {
+  font-size: 10px;
+}
+
+.bottom-nav a:first-child {
+  color: #e50914;
+}
+
+@media (min-width: 700px) {
+  .drama-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero {
+    min-height: 400px;
+  }
+  }
